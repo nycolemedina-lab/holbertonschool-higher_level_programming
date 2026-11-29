@@ -1,7 +1,10 @@
 #!/usr/bin/node
-const { argv } = require('node:process');
+const count = process.argv.length - 2;
 
-// print process.argv
-argv.forEach((val, index) => {
-  console.log(`${index}: ${val}`);
-});
+if (count === 0) {
+  console.log('No argument');
+} else if (count === 1) {
+  console.log('Argument found');
+} else {
+  console.log('Arguments found');
+}
