@@ -12,4 +12,3 @@ if (isNaN(num)) {
     console.log(row);
   }
 }
-
